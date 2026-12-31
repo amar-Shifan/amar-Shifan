@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-burgundy.svg",
+  "backgroundColor": "#0B0B0D",
+  "foregroundColor": "#EDEDEF",
+  "strongColor": "#E0446C",
+  "weakColor": "#6B6B73",
+  "radarColor": "#C2294F",
+  "growingAnimation": true,
+  "contribColors": ["#1A1A1F", "#4A0B1C", "#7A1430", "#B0244A", "#E0446C"]
+}
