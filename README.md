@@ -1,12 +1,71 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="Amar Shifan VP, Full-Stack MERN Developer" width="100%"/>
+</p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/QkZ3W3gc) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/amar-shifan-184764316) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amarshifaanvp@gmail.com) 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=E0446C&center=true&vCenter=true&width=640&lines=Building+full-stack+web+apps+with+MERN+%26+Next.js;4+live+client+websites+shipped;Booking+platforms+%C2%B7+E-commerce+%C2%B7+RAG+apps;Open+to+full-stack+developer+roles" alt="Typing intro"/>
+</p>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![SolidJS](https://img.shields.io/badge/SolidJS-2c4f7c?style=for-the-badge&logo=solid&logoColor=c8c9cb) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=amar-Shifan&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=amar-Shifan&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=amar-Shifan&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<p align="center">
+  <a href="https://www.linkedin.com/in/amar-shifan-184764316/"><img src="https://img.shields.io/badge/LinkedIn-0B0B0D?style=for-the-badge&logo=linkedin&logoColor=E0446C" alt="LinkedIn"/></a>
+  <a href="mailto:amarshifaanvp@gmail.com"><img src="https://img.shields.io/badge/Email-0B0B0D?style=for-the-badge&logo=gmail&logoColor=E0446C" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=amar-Shifan&style=for-the-badge&color=9B1B3A&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+### `> whoami`
+
+```js
+const amar = {
+  role:      "Full-Stack MERN Developer",
+  location:  "Kannur, Kerala, India",
+  building:  ["Boardly: live tutoring app", "Client sites @ Esconix"],
+  learning:  ["BS Data Science, IIT Madras", "MERN @ Brocamp"],
+  openTo:    "Full-stack / MERN developer roles",
+};
+```
+
+### `> tech_stack`
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,redux,tailwind,html,css,sass,git,github,vercel,figma&theme=dark&perline=8" alt="Tech stack"/>
+</p>
+
+### `> shipped_for_clients`
+
+| Project | What it is | Live |
+| --- | --- | --- |
+| **District VIII** | Gaming arena booking with live table/PS5 availability + admin dashboard | <a href="https://www.districtviii.in/"><img src="https://img.shields.io/badge/visit-districtviii.in-9B1B3A?style=flat-square&labelColor=0B0B0D"/></a> |
+| **Scottish Club** | Snooker club booking with Razorpay payments, membership and offers | <a href="https://www.scottishclub.in/"><img src="https://img.shields.io/badge/visit-scottishclub.in-9B1B3A?style=flat-square&labelColor=0B0B0D"/></a> |
+| **Al Assal Services** | Business site for a Doha consultancy, with 7 service pages and a blog | <a href="https://alassalservice.com/"><img src="https://img.shields.io/badge/visit-alassalservice.com-9B1B3A?style=flat-square&labelColor=0B0B0D"/></a> |
+| **Lim Events** | Portfolio and enquiry site for an event planning company | <a href="https://www.limevents.in/"><img src="https://img.shields.io/badge/visit-limevents.in-9B1B3A?style=flat-square&labelColor=0B0B0D"/></a> |
+
+### `> featured_repos`
+
+| Repo | Stack | About |
+| --- | --- | --- |
+| [**Stolex**](https://github.com/amar-Shifan/stolex) | Express · MongoDB · EJS | Footwear e-commerce: Google login, Razorpay, wallet, returns, offers, PDF/Excel reports |
+| [**CuraLink**](https://github.com/amar-Shifan/CuraLink) | MERN | Doctor consultations: 3 roles, live slot booking, 10-min slot hold, payments |
+| [**Boardly**](https://github.com/amar-Shifan/Boardly) | React · TS · Express 5 | Tutoring app with live video and a shared whiteboard *(in progress)* |
+| [**NoteBot**](https://github.com/amar-Shifan/NoteBot) | TS · LangChain · Gemini | RAG app that answers questions about your PDF notes |
+
+### `> contributions --3d`
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-burgundy.svg" alt="3D contribution graph" width="100%"/>
+</p>
+
+### `> stats`
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=amar-Shifan&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B0B0D&title_color=E0446C&icon_color=C2294F&text_color=D4D4D8&rank_icon=github" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amar-Shifan&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=E0446C&text_color=D4D4D8&langs_count=6" alt="Top languages"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=amar-Shifan&hide_border=true&background=0B0B0D&ring=C2294F&fire=E0446C&currStreakNum=F2F2F3&sideNums=F2F2F3&currStreakLabel=E0446C&sideLabels=D4D4D8&dates=8A8A92&stroke=2A0A15" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0D,100:9B1B3A&height=110&section=footer" width="100%" alt=""/>
+</p>
