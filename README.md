@@ -59,8 +59,7 @@ const amar = {
 ### `> stats`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=amar-Shifan&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B0B0D&title_color=E0446C&icon_color=C2294F&text_color=D4D4D8&rank_icon=github" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amar-Shifan&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=E0446C&text_color=D4D4D8&langs_count=6" alt="Top languages"/>
+  <img src="https://streak-stats.demolab.com?user=amar-Shifan&hide_border=true&background=0B0B0D&ring=C2294F&fire=E0446C&currStreakNum=F2F2F3&sideNums=F2F2F3&currStreakLabel=E0446C&sideLabels=D4D4D8&dates=8A8A92&stroke=2A0A15" alt="GitHub streak"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=amar-Shifan&hide_border=true&background=0B0B0D&ring=C2294F&fire=E0446C&currStreakNum=F2F2F3&sideNums=F2F2F3&currStreakLabel=E0446C&sideLabels=D4D4D8&dates=8A8A92&stroke=2A0A15" alt="GitHub streak"/>
