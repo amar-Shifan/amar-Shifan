@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=E0446C&center=true&vCenter=true&width=640&lines=Building+full-stack+web+apps+with+MERN+%26+Next.js;4+live+client+websites+shipped;Booking+platforms+%C2%B7+E-commerce+%C2%B7+RAG+apps;Open+to+full-stack+developer+roles" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=E0446C&center=true&vCenter=true&width=640&lines=Building+full-stack+web+apps+with+MERN+%26+Next.js;Shipping+real+products+for+real+clients;Booking+platforms+%C2%B7+E-commerce+%C2%B7+RAG+apps;Open+to+full-stack+developer+roles" alt="Typing intro"/>
 </p>
 
 <p align="center">
