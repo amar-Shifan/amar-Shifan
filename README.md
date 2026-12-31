@@ -61,9 +61,6 @@ const amar = {
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=amar-Shifan&hide_border=true&background=0B0B0D&ring=C2294F&fire=E0446C&currStreakNum=F2F2F3&sideNums=F2F2F3&currStreakLabel=E0446C&sideLabels=D4D4D8&dates=8A8A92&stroke=2A0A15" alt="GitHub streak"/>
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=amar-Shifan&hide_border=true&background=0B0B0D&ring=C2294F&fire=E0446C&currStreakNum=F2F2F3&sideNums=F2F2F3&currStreakLabel=E0446C&sideLabels=D4D4D8&dates=8A8A92&stroke=2A0A15" alt="GitHub streak"/>
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0D,100:9B1B3A&height=110&section=footer" width="100%" alt=""/>
